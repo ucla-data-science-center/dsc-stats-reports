@@ -60,6 +60,35 @@ Alley, Gassen and Slavich, ["The effects of childhood adversity on twenty-five d
 
 Relationship: analysis of MIDUS data held at ICPSR by UCLA researchers. This is use of ICPSR data, not a DSC deposit. It shows what the bibliography record looks like, and the same kind of record is the next step for the studies featured above.
 
+## Articles ICPSR sent from its bibliography
+
+ICPSR staff sent DSC a list of 22 articles, 2025 and 2026, that use ICPSR datasets that came from UCLA. These are works that analyze UCLA-origin data held at ICPSR, which is the kind of subsequent use this page set out to find. The list gives titles and DOIs only. It does not name the ICPSR study behind each article, and it does not say whether the authors are at UCLA. Journal and year come from Crossref. DSC's role on each underlying study follows the same rule as the rest of this page: it is documented only where a row above says so.
+
+| Article | Journal | Year |
+|---|---|---|
+| [On recoding ordered treatments as binary indicators](https://doi.org/10.1162/rest_a_01462) | *Review of Economics and Statistics* | 2026 |
+| [Job strain and cardiovascular mortality over long-term follow-up: A harmonized multicohort individual participant data meta-analysis](https://doi.org/10.5271/sjweh.4325) | *Scandinavian Journal of Work, Environment & Health* | 2026 |
+| [The role of sanitary pads in school achievement in low-income settings](https://doi.org/10.1016/j.ssresearch.2026.103395) | *Social Science Research* | 2026 |
+| [Nicotine and heavy metal exposure in recent exclusive cigar users: Insights from the U.S. Population Assessment of Tobacco and Health Study wave 7 (2022−2023)](https://doi.org/10.1016/j.pmedr.2026.103648) | *Preventive Medicine Reports* | 2026 |
+| [Caregiver outcomes in nurse-led telephonic versus specialty palliative care for the seriously ill](https://doi.org/10.1136/spcare-2026-006291) | *BMJ Supportive & Palliative Care* | 2026 |
+| [Racial differences in the association between school quality and adult health: A nationally representative longitudinal study](https://doi.org/10.1007/s40615-026-03118-4) | *Journal of Racial and Ethnic Health Disparities* | 2026 |
+| [Curvilinear associations of discrimination attributions with inflammatory and antiviral gene expression](https://doi.org/10.1016/j.psyneuen.2026.107983) | *Psychoneuroendocrinology* | 2026 |
+| [What problem do intermediaries solve? Evidence from real estate markets](https://doi.org/10.1093/rfs/hhaf061) | *The Review of Financial Studies* | 2025 |
+| [Erasure of anti-trans violence data in the United States](https://doi.org/10.1177/23258292251414166) | *LGBT Health* | 2026 |
+| [Neighborhood disadvantage, functional difficulty, and cognitive decline among older Mexican Americans](https://doi.org/10.1007/s40615-025-02831-w) | *Journal of Racial and Ethnic Health Disparities* | 2026 |
+| [Pickleball and ball sports-related ocular trauma in the United States](https://doi.org/10.1038/s41433-025-04192-4) | *Eye* | 2026 |
+| [Work stress and perceived memory: Longitudinal insights from the job demand-control and effort-reward imbalance models](https://doi.org/10.1080/09658211.2026.2617345) | *Memory* | 2026 |
+| [Workplace discrimination and risk of alcohol abuse: A prospective cohort study in the United States](https://doi.org/10.1016/j.psychres.2026.116983) | *Psychiatry Research* | 2026 |
+| [Navigating intersectional margins: A multilevel analysis of first- and second-generation immigrant students' academic outcomes within urban coethnic communities](https://doi.org/10.1177/00420859261417347) | *Urban Education* | 2026 |
+| [Latino racial classifications and political behavior: The implications of linked fate prioritization](https://doi.org/10.1007/s11109-026-10125-y) | *Political Behavior* | 2026 |
+| [Neighborhood opportunity and cellular senescence in a national sample of U.S. adults](https://doi.org/10.1016/j.socscimed.2026.119196) | *Social Science & Medicine* | 2026 |
+| [Association of ZIP code sociodemographic characteristics with radiation oncology services, payments, and technique utilization](https://doi.org/10.3389/fonc.2026.1694910) | *Frontiers in Oncology* | 2026 |
+| [Division of housework, sexual intimacy, and relationship quality in different-sex and same-sex couples](https://doi.org/10.1111/jomf.70073) | *Journal of Marriage and Family* | 2026 |
+| [Discrimination and C-reactive protein across the life course: Findings from three national US cohorts](https://doi.org/10.1016/j.bbi.2026.106816) | *Brain, Behavior, and Immunity* | 2026 |
+| [Health and psychosocial differences between binary transgender and nonbinary adults: A national probability sample analysis](https://doi.org/10.1016/j.psychres.2026.117183) | *Psychiatry Research* | 2026 |
+| [Impact of work-family conflict on perceived stress: Cross-sectional and longitudinal evidence from the Midlife in Japan study](https://doi.org/10.1097/JOM.0000000000003662) | *Journal of Occupational & Environmental Medicine* | 2026 |
+| [Short-term temperature and precipitation patterns associated with firearm discharge incidents in Detroit, MI, USA 2021–2025: A time-stratified case-crossover study](https://doi.org/10.1016/j.envres.2026.124479) | *Environmental Research* | 2026 |
+
 ## Other pathways
 
 - **UCLA Dataverse**, the open route, started in 2018. DSC staff ran it: setup, accounts, DOIs, support and upkeep. For many projects it is also the first place DSC helps with curation. Staff advise on documentation and structure, then tell ICPSR and pass the project on, per the director's account. See [Infrastructure](infrastructure.qmd) for deposits, downloads and linked papers.
