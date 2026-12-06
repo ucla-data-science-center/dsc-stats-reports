@@ -172,7 +172,7 @@ The scholarship belongs to Nguyen's initiative and the Cotsen researchers. Doug 
 ::: {.callout-note .long-view}
 ## The long view (history, as of 2026)
 
-The archive answered research questions from its early years: data discovery, codebooks, and help with statistical software. The 2018 redesign widened consulting to the whole research life cycle, from data management plans to publication and preservation, and added GIS, 3D capture, machine learning, research software, and reproducible workflows. From about 2023 the work shifted from single appointments toward project support that ran for months. [Read the consulting section of the history](https://ucla-data-science-center.github.io/ssda-dsc-history/history-companion.html#consulting-from-reference-desk-to-research-partner)
+The history traces consulting from a reference desk for data discovery and codebooks to project support that ran for months from about 2023. [Read the consulting section of the history](https://ucla-data-science-center.github.io/ssda-dsc-history/history-companion.html#consulting-from-reference-desk-to-research-partner)
 :::
 
 ## Detailed evidence
