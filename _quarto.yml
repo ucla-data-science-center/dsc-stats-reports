@@ -51,12 +51,12 @@ website:
     left:
       - text: "Overview"
         href: index.qmd
-      - text: "Data publication and reuse"
+      - text: "Data and infrastructure"
         menu:
           - href: publication.qmd
             text: "Data publication and reuse"
           - href: investments.qmd
-            text: "Shared investments"
+            text: "Shared funding and resources"
           - href: infrastructure.qmd
             text: "Infrastructure and usage"
       - text: "Research support"
@@ -70,7 +70,7 @@ website:
       - text: "Teaching"
         menu:
           - href: capability.qmd
-            text: "Research capability built"
+            text: "Research skills developed"
           - href: instruction.qmd
             text: "Instruction"
       - text: "History since 1961"
