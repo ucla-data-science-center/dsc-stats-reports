@@ -67,7 +67,7 @@ website:
             text: "Consulting"
           - href: reach.qmd
             text: "Where users are on campus"
-      - text: "Teaching and researcher development"
+      - text: "Teaching"
         menu:
           - href: capability.qmd
             text: "Research capability built"

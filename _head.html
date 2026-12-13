@@ -1,2 +1,9 @@
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#003B5C">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#003B5C">
+<script>
+// Put the skip link first in the page order so one Tab reaches it, before the navbar.
+document.addEventListener("DOMContentLoaded", function () {
+  var s = document.querySelector("a.visually-hidden-focusable");
+  if (s && document.body.firstElementChild !== s) document.body.insertBefore(s, document.body.firstChild);
+});
+</script>
