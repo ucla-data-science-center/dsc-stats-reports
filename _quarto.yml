@@ -49,34 +49,42 @@ website:
     # Same title and menus as the history site (ssda-dsc-history/nav/shared-navbar.yml).
     # Keep the order and labels identical in both repos.
     left:
-      - text: "Research enabled"
+      - text: "Overview"
+        href: index.qmd
+      - text: "Data publication and reuse"
         menu:
-          - href: index.qmd
-            text: "Home"
-          - href: research.qmd
-            text: "Research enabled"
           - href: publication.qmd
             text: "Data publication and reuse"
-          - href: capability.qmd
-            text: "Research capability built"
           - href: investments.qmd
             text: "Shared investments"
+          - href: infrastructure.qmd
+            text: "Infrastructure and usage"
+      - text: "Research collaborations"
+        menu:
+          - href: research.qmd
+            text: "Research enabled"
           - href: consulting.qmd
             text: "Consulting"
-          - href: instruction.qmd
-            text: "Instruction"
-          - href: infrastructure.qmd
-            text: "Infrastructure"
           - href: reach.qmd
             text: "Where users are on campus"
-          - href: about.qmd
-            text: "About and methodology"
-      - text: "Archive history"
+      - text: "Teaching and researcher development"
+        menu:
+          - href: capability.qmd
+            text: "Research capability built"
+          - href: instruction.qmd
+            text: "Instruction"
+      - text: "History since 1961"
         menu:
           - text: "The history, 1961 to 2026"
             href: https://ucla-data-science-center.github.io/ssda-dsc-history/history.html
           - text: "Evidence companion"
             href: https://ucla-data-science-center.github.io/ssda-dsc-history/history-companion.html
+      - text: "Sources and methods"
+        menu:
+          - href: about.qmd
+            text: "About and methodology"
+          - href: metrics-governance.md
+            text: "Metrics governance"
     right:
       - icon: github
         href: https://github.com/ucla-data-science-center/dsc-stats-reports
