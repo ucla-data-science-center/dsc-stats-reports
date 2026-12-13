@@ -32,14 +32,14 @@ fte_now  <- if (nrow(staff_fte) > 0) sprintf("%.1f", staff_fte$fte[which.max(sta
 On August 24, 2026, the UCLA Library dissolved DSC as a unit and moved its staff into Research Services. This site documents the work and research infrastructure formerly coordinated through DSC. Prepared by Tim Dennis from DSC records and cited sources, it is not an official statement of the UCLA Library.
 :::
 
-**UCLA's data archive helped research teams prepare data, publish it, and keep it usable for others.** Since 1961 UCLA has kept research data for reuse. From 2018 the Data Science Center ran UCLA Dataverse, helped teams prepare data for publication at ICPSR, and ran governed access to large and restricted data.
+**UCLA's data archive helped research teams prepare data, publish it, and keep it usable for others.** The Center also taught workshops and consulted across campus (see Reach and capacity below). Since 1961 UCLA has kept research data for reuse. From 2018 the Data Science Center ran UCLA Dataverse, helped teams prepare data for publication at ICPSR, and ran governed access to large and restricted data.
 
 ## Two examples
 
-- **COVID Prison Policy Index (ICPSR 38730).** UCLA Law's COVID Behind Bars project published five studies at ICPSR. DSC staff advised on documentation, prepared files, connected the team to ICPSR and met with the team during curation, per the director's account. The scope of DSC's work on each study is not documented separately.
-- **TransPop (ICPSR 37938).** A Williams Institute study published at ICPSR. DSC's work was of the same kind, on the same basis.
+- **COVID Prison Policy Index ([ICPSR 38730](https://doi.org/10.3886/ICPSR38730.v1)).** UCLA Law's COVID Behind Bars project published five studies at ICPSR. DSC staff advised on documentation, prepared files, connected the team to ICPSR and met with the team during curation, per the director's account. The scope of DSC's work on each study is not documented separately.
+- **TransPop ([ICPSR 37938](https://doi.org/10.3886/ICPSR37938.v1)).** A Williams Institute study published at ICPSR. DSC's work was of the same kind, on the same basis.
 
-[Data publication and reuse](publication.qmd): the studies, what DSC did on each, and what is known about their use. [History since 1961](https://ucla-data-science-center.github.io/ssda-dsc-history/history.html): the long account.
+[Data publication and reuse](publication.qmd#studies-and-dscs-contribution): the studies, what DSC did on each, the sources for that account, and what is known about their use. [History since 1961](https://ucla-data-science-center.github.io/ssda-dsc-history/history.html): the long account.
 
 ## Reach and capacity
 

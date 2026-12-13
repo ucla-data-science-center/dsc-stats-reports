@@ -59,7 +59,7 @@ website:
             text: "Shared investments"
           - href: infrastructure.qmd
             text: "Infrastructure and usage"
-      - text: "Research collaborations"
+      - text: "Research support"
         menu:
           - href: research.qmd
             text: "Research enabled"
@@ -118,6 +118,7 @@ format:
   html:
     css: styles.css
     include-in-header: _head.html
+    include-before-body: _skip.html
     include-after-body: _brand-strip.html
     smooth-scroll: true
     toc: true
